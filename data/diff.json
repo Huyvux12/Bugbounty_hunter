@@ -1,1 +1,1 @@
-{"added":[],"removed":[{"id":"intigriti:upholdcom","name":"Uphold","platform":"intigriti"},{"id":"intigriti:uzleuven","name":"UZ Leuven","platform":"intigriti"},{"id":"intigriti:website","name":"Kinepolis Group","platform":"intigriti"}],"scope_changes":[],"program_changes":[]}
+{"added":[{"id":"hackerone:mariadb","name":"MariaDB","platform":"hackerone","url":"https://hackerone.com/mariadb"}],"removed":[{"id":"intigriti:heretechnologies","name":"Here Technologies","platform":"intigriti"}],"scope_changes":[],"program_changes":[]}
