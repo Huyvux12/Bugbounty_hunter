@@ -1,1 +1,1 @@
-[]
+[{"id":"intigriti:postibugbounty","platform":"intigriti","handle":"postibugbounty","name":"Posti Bug Bounty ","url":"https://www.intigriti.com/programs/posti/postibugbounty/detail","offers_bounty":true,"status":"open","easy_score":70,"reasons":["có bounty","48 host/repo cụ thể","program mới","scope rộng"],"concrete_count":48,"min_bounty":100.0,"max_bounty":2000.0,"currency":"EUR","first_seen":"2026-12-07T05:46:15Z","added_assets":[],"reward_types":["cash"],"scope_kinds":["domain","mobile","url"],"summary_vi":null,"policy_url":null,"contact":null}]

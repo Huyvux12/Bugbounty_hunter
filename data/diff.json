@@ -1,1 +1,1 @@
-{"added":[],"removed":[{"id":"intigriti:monzopublicbugbountyprogram","name":"Monzo Public Bug Bounty Program","platform":"intigriti"},{"id":"intigriti:pdqcomprivate","name":"PDQ bug bounty program","platform":"intigriti"}],"scope_changes":[],"program_changes":[]}
+{"added":[{"id":"intigriti:postibugbounty","name":"Posti Bug Bounty ","platform":"intigriti","url":"https://www.intigriti.com/programs/posti/postibugbounty/detail"}],"removed":[],"scope_changes":[],"program_changes":[]}
