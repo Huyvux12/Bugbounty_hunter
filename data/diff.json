@@ -1,1 +1,1 @@
-{"added":[],"removed":[{"id":"bugcrowd:agile-pulse","name":"AgilePulse Marketplace Bug Bounty Program","platform":"bugcrowd"},{"id":"intigriti:nmt","name":"Axel Springer National Media & Tech","platform":"intigriti"}],"scope_changes":[],"program_changes":[]}
+{"added":[{"id":"bugcrowd:agile-pulse","name":"AgilePulse Marketplace Bug Bounty Program","platform":"bugcrowd","url":"https://bugcrowd.com/engagements/agile-pulse"}],"removed":[{"id":"intigriti:saltohomesolutions","name":"Salto Home Solutions","platform":"intigriti"}],"scope_changes":[],"program_changes":[]}
