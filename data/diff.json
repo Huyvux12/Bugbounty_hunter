@@ -1,1 +1,1 @@
-{"added":[],"removed":[],"scope_changes":[],"program_changes":[]}
+{"added":[],"removed":[],"scope_changes":[{"id":"intigriti:simscale","name":"SimScale","platform":"intigriti","url":"https://www.intigriti.com/programs/simscale/simscale/detail","added":["SimScale MCP and OAuth"],"removed":[],"scopes":{"in_scope":{"added":["SimScale MCP and OAuth"],"removed":[],"updated":[]}}}],"program_changes":[]}
