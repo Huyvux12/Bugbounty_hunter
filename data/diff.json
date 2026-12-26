@@ -1,1 +1,1 @@
-{"added":[],"removed":[{"id":"intigriti:allegrobugbounty","name":"Allegro","platform":"intigriti"}],"scope_changes":[],"program_changes":[]}
+{"added":[{"id":"intigriti:dstnybugbounty","name":"Dstny","platform":"intigriti","url":"https://www.intigriti.com/programs/dstny/dstnybugbounty/detail"}],"removed":[{"id":"intigriti:dropbox","name":"Dropbox Bug Bounty","platform":"intigriti"},{"id":"intigriti:nexuzhealth","name":"Nexuzhealth","platform":"intigriti"},{"id":"intigriti:vrtnv","name":"VRT","platform":"intigriti"}],"scope_changes":[],"program_changes":[]}
