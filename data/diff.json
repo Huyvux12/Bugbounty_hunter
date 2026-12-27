@@ -1,1 +1,1 @@
-{"added":[],"removed":[{"id":"hackerone:gocd","name":"GoCD","platform":"hackerone"}],"scope_changes":[],"program_changes":[]}
+{"added":[{"id":"self-host:gladia-io","name":"gladia.io","platform":"self-host","url":"https://www.gladia.io/bug-bounty"}],"removed":[],"scope_changes":[],"program_changes":[]}
